@@ -1,0 +1,14 @@
+,dtype,missing,missing_pct,distinct
+App,object,0,0.0,9660
+Category,object,0,0.0,34
+Rating,float64,1474,13.6,40
+Reviews,object,0,0.0,6002
+Size,object,0,0.0,462
+Installs,object,0,0.0,22
+Type,object,1,0.01,3
+Price,object,0,0.0,93
+Content Rating,object,1,0.01,6
+Genres,object,0,0.0,120
+Last Updated,object,0,0.0,1378
+Current Ver,object,8,0.07,2832
+Android Ver,object,3,0.03,33

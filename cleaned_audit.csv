@@ -1,0 +1,14 @@
+,dtype,missing,missing_pct,distinct
+app,object,0,0.0,9659
+category,object,0,0.0,33
+rating,float64,1465,14.15,39
+reviews,int64,0,0.0,6001
+size,float64,1526,14.73,459
+installs,int64,0,0.0,20
+type,object,0,0.0,2
+price,float64,0,0.0,92
+content_rating,object,0,0.0,6
+genres,object,0,0.0,119
+last_updated,datetime64[ns],0,0.0,1377
+current_ver,object,8,0.08,2831
+android_ver,object,2,0.02,33

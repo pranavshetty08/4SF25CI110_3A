@@ -1,0 +1,55 @@
+SHA-256: 3e438f48161961933d26e99a8d9fc8ed79edfaa9fb34f8838e1ab4ec7a9fab91
+Original shape (10841, 13), deep memory 7,619,474 bytes.
+Raw exact duplicates: 483.
+Raw size recorded as varies by device: 1695.
+                                               App       Category  Rating Reviews Size    Installs Type Price Content Rating                    Genres     Last Updated        Current Ver  Android Ver
+    Photo Editor & Candy Camera & Grid & ScrapBook ART_AND_DESIGN     4.1     159  19M     10,000+ Free     0       Everyone              Art & Design  January 7, 2018              1.0.0 4.0.3 and up
+                               Coloring book moana ART_AND_DESIGN     3.9     967  14M    500,000+ Free     0       Everyone Art & Design;Pretend Play January 15, 2018              2.0.0 4.0.3 and up
+U Launcher Lite – FREE Live Cool Themes, Hide Apps ART_AND_DESIGN     4.7   87510 8.7M  5,000,000+ Free     0       Everyone              Art & Design   August 1, 2018              1.2.4 4.0.3 and up
+                             Sketch - Draw & Paint ART_AND_DESIGN     4.5  215644  25M 50,000,000+ Free     0           Teen              Art & Design     June 8, 2018 Varies with device   4.2 and up
+             Pixel Draw - Number Art Coloring Book ART_AND_DESIGN     4.3     967 2.8M    100,000+ Free     0       Everyone   Art & Design;Creativity    June 20, 2018                1.1   4.4 and up
+Invalid-field counts after deduplication (flags can overlap):
+missing_app            0
+malformed_category     1
+bad_update_date        1
+bad_reviews            1
+bad_installs           1
+bad_price              1
+invalid_rating         1
+bad_type               1
+price_type_mismatch    0
+Flagged rows:
+                                            app category  rating reviews installs     price type last_updated
+10472  Life Made WI-Fi Touchscreen Photo Frame      1.9    19.0    3.0M     Free  Everyone    0       1.0.19
+Removed 483 exact/whitespace-equivalent duplicates and 1 invalid rows.
+Inferred 1 missing type values from price.
+Retained 698 additional rows sharing an app title.
+Title-level sensitivity (first row per title):
+type
+Free    100000.0
+Paid      1000.0
+Cleaned shape (10357, 13). Final shape (10357, 23).
+                                             dtype  missing  missing_pct  distinct
+app                                         object        0         0.00      9659
+category                                    object        0         0.00        33
+rating                                     float64     1465        14.15        39
+reviews                                      int64        0         0.00      6001
+size                                       float64     1526        14.73       459
+installs                                     int64        0         0.00        20
+type                                        object        0         0.00         2
+price                                      float64        0         0.00        92
+content_rating                              object        0         0.00         6
+genres                                      object        0         0.00       119
+last_updated                        datetime64[ns]        0         0.00      1377
+current_ver                                 object        8         0.08      2831
+android_ver                                 object        2         0.02        33
+update_age_days                              int64        0         0.00      1377
+update_month                                 int32        0         0.00        12
+updated_on_weekend                            bool        0         0.00         2
+log_installs_floor                         float64        0         0.00        20
+log_review_count                           float64        0         0.00      6001
+reviews_per_1000_reported_installs         float64       15         0.14      6295
+price_band                                category        0         0.00         4
+size_band                                 category     1526        14.73         3
+genre_count                                  Int64        0         0.00         2
+android_min_major                            Int64     1243        12.00         8

@@ -1,0 +1,3 @@
+type,listings,ratings,median_rating,median_installs,rating_coverage_pct
+Free,9592,8279,4.3,100000.0,86.3115095913261
+Paid,765,613,4.4,1000.0,80.13071895424837
